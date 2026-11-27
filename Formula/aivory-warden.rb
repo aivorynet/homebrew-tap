@@ -2,28 +2,28 @@
 class AivoryWarden < Formula
   desc "Rotate access tokens on a schedule and use them without handling them"
   homepage "https://github.com/aivorynet/warden"
-  version "2026.11.1"
+  version "2026.11.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/aivorynet/warden/releases/download/v2026.11.1/aivory-warden-aarch64-apple-darwin.tar.gz"
-      sha256 "37b4ab78f582412297fff2066611a6d6e2ad6055627bb5342946820af8edbdce"
+      url "https://github.com/aivorynet/warden/releases/download/v2026.11.2/aivory-warden-aarch64-apple-darwin.tar.gz"
+      sha256 "8d7fee51c051a4f3553809ca30646b3f4004e08a534328d538bb91b092a43eb4"
     end
     on_intel do
-      url "https://github.com/aivorynet/warden/releases/download/v2026.11.1/aivory-warden-x86_64-apple-darwin.tar.gz"
-      sha256 "d86d71588ae489ca4c5f02630a97cc19dfa88c006b8c1248daff4def994ac81c"
+      url "https://github.com/aivorynet/warden/releases/download/v2026.11.2/aivory-warden-x86_64-apple-darwin.tar.gz"
+      sha256 "82e5aff7b7cb75bec3187b1a2b92052cdfede773e64a054d6ae265cf909853ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aivorynet/warden/releases/download/v2026.11.1/aivory-warden-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ff3d8d2a75c62a1e9c31b8f1f6a87ac86b1f3cd8c8cb1473a3a424eb7a379c81"
+      url "https://github.com/aivorynet/warden/releases/download/v2026.11.2/aivory-warden-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f7f2d209709f8db6bdb14bc312cdec51c7ddfe383b7eea576773444143b19810"
     end
     on_intel do
-      url "https://github.com/aivorynet/warden/releases/download/v2026.11.1/aivory-warden-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cb9d41bfcde8d5fc006edd2e7f675a8d032593fadd64a4c04958840368198150"
+      url "https://github.com/aivorynet/warden/releases/download/v2026.11.2/aivory-warden-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4835d6ded9b5f5a2cd13a0a325d116b4e7df42399e02f9aae8ab4865754bdf9d"
     end
   end
 
