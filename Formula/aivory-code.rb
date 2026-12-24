@@ -4,24 +4,24 @@
 class AivoryCode < Formula
   desc "War room for coding agents: Claude Code, Codex CLI and Gemini CLI on one screen"
   homepage "https://github.com/aivorynet/aivory-code"
-  version "2026.2.3"
+  version "2026.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/aivorynet/aivory-code/releases/download/v2026.2.3/aivory-macos-arm64.tar.gz"
-      sha256 "a59a925de690e9239543d8b8ad64033c8f0cff86bf24d850bdace9bb6478792d"
+      url "https://github.com/aivorynet/aivory-code/releases/download/v2026.3.0/aivory-macos-arm64.tar.gz"
+      sha256 "da9eb0bf3742aac3ede567164be0f14879cc1d2199927b52660251588ee626e5"
     end
     on_intel do
-      url "https://github.com/aivorynet/aivory-code/releases/download/v2026.2.3/aivory-macos-x64.tar.gz"
-      sha256 "a2f54c10926f2fd57613b00523ecfd721b2979e0f34e2ada076337c640fc1def"
+      url "https://github.com/aivorynet/aivory-code/releases/download/v2026.3.0/aivory-macos-x64.tar.gz"
+      sha256 "c4ab0c17cdffed6e3a3b9aab4f85fb00cf47ebcdf25b2a3e98a7f46dfc8d75b3"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/aivorynet/aivory-code/releases/download/v2026.2.3/aivory-linux-x64.tar.gz"
-      sha256 "b111392cef5f8e8b033334596413781860179dee7cf3fb707d1d1ec4af193c66"
+      url "https://github.com/aivorynet/aivory-code/releases/download/v2026.3.0/aivory-linux-x64.tar.gz"
+      sha256 "dec66f49d9c4e67a9881d515a2b25e2e961f6564b0ad205fc41a6b0f0177b0d7"
     end
   end
 
